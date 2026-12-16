@@ -1,0 +1,4 @@
+# Removed files: send old addresses to the homepage
+/og-source / 302
+/og-source.html / 302
+/.playwright-cli/* / 302
